@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>SmartKitchen - Home</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">SmartKitchen</div>
+        
+        <nav class="desktop-nav">
+            <a href="#">Favoritos</a>
+            <a href="#">Adicionar</a>
+            <a href="#">Lista de Compras</a>
+        </nav>
+
+        <div class="user-profile">
+            <img src="https://ui-avatars.com/api/?name=User&background=random" alt="Perfil">
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="search-section">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Digite seus ingredientes (ex: ovos, farinha, leite)...">
+            </div>
+            <button class="btn-primary">Pesquisar Receitas</button>
+        </section>
+
+        <section class="pantry-section">
+            <h2>Sua Dispensa Rápida</h2>
+            <div class="tags-container">
+                <span class="tag">Ovos <span class="close">×</span></span>
+                <span class="tag">Farinha <span class="close">×</span></span>
+                <span class="tag">Leite <span class="close">×</span></span>
+                <span class="tag">Manteiga <span class="close">×</span></span>
+                <span class="tag">Chocolate <span class="close">×</span></span>
+            </div>
+        </section>
+
+        <section class="suggestions-section">
+            <h2>Sugestões Recentes</h2>
+            <div class="cards-grid">
+                <div class="recipe-card-placeholder">
+                    <div class="card-image"></div>
+                    <div class="card-lines">
+                        <div class="line"></div>
+                        <div class="line short"></div>
+                    </div>
+                </div>
+                <div class="recipe-card-placeholder">
+                    <div class="card-image"></div>
+                    <div class="card-lines">
+                        <div class="line"></div>
+                        <div class="line short"></div>
+                    </div>
+                </div>
+                <div class="recipe-card-placeholder">
+                    <div class="card-image"></div>
+                    <div class="card-lines">
+                        <div class="line"></div>
+                        <div class="line short"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
